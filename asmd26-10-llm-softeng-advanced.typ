@@ -1,4 +1,4 @@
-#import "@preview/touying:0.8.0": *
+#import "@preview/touying:0.8.1": *
 #import "themes/theme.typ": *
 #import "@preview/fontawesome:0.6.2": *
 #import "@preview/ctheorems:1.1.3": *

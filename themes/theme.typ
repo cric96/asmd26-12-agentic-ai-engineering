@@ -1,6 +1,6 @@
 // This theme is inspired by https://github.com/matze/mtheme
 // The origin code was written by https://github.com/Enivex
-#import "@preview/touying:0.8.0": *
+#import "@preview/touying:0.8.1": *
 
 /// Default slide function for the presentation.
 ///
